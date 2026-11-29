@@ -1,11 +1,11 @@
 {
-  "total_generated": 44,
+  "total_generated": 45,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 39,
   "last_long_reciter_idx": 0,
-  "batch_idx": 20,
+  "batch_idx": 21,
   "history": [
     {
       "kind": "long_surah",
@@ -387,9 +387,18 @@
       "duration": 122.7,
       "video_id": "MvDQqhlEw5w",
       "date": "2026-11-28 21:32:18"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "sihr",
+      "title": "رقية السحر وإبطاله",
+      "ayahs": 32,
+      "duration": 224.8,
+      "video_id": "mwlt2r-_7Ec",
+      "date": "2026-11-29 21:34:43"
     }
   ],
-  "daily_cycle_idx": 44,
+  "daily_cycle_idx": 45,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -431,8 +440,9 @@
     "257593_medium.mp4",
     "289687_medium.mp4",
     "330898_medium.mp4",
-    "382120_medium.mp4"
+    "382120_medium.mp4",
+    "42420-431511648_medium.mp4"
   ],
   "compilation_idx": 20,
-  "ruqyah_idx": 20
+  "ruqyah_idx": 21
 }
