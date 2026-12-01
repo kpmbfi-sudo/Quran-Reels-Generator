@@ -1,9 +1,9 @@
 {
-  "total_generated": 45,
+  "total_generated": 46,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
-  "last_long_surah": 39,
+  "last_long_surah": 41,
   "last_long_reciter_idx": 0,
   "batch_idx": 21,
   "history": [
@@ -396,9 +396,18 @@
       "duration": 224.8,
       "video_id": "mwlt2r-_7Ec",
       "date": "2026-11-29 21:34:43"
+    },
+    {
+      "kind": "long_surah",
+      "surah": 41,
+      "surah_name": "سورة فصلت",
+      "ayahs": 54,
+      "duration": 950.2,
+      "video_id": "SnJRfpjFv6I",
+      "date": "2026-12-01 04:32:22"
     }
   ],
-  "daily_cycle_idx": 45,
+  "daily_cycle_idx": 46,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -441,7 +450,8 @@
     "289687_medium.mp4",
     "330898_medium.mp4",
     "382120_medium.mp4",
-    "42420-431511648_medium.mp4"
+    "42420-431511648_medium.mp4",
+    "91064-625091880_medium.mp4"
   ],
   "compilation_idx": 20,
   "ruqyah_idx": 21
