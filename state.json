@@ -1,5 +1,5 @@
 {
-  "total_generated": 46,
+  "total_generated": 47,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -405,9 +405,17 @@
       "duration": 950.2,
       "video_id": "SnJRfpjFv6I",
       "date": "2026-12-01 04:32:22"
+    },
+    {
+      "kind": "compilation",
+      "title": "سور الرحمة والمغفرة | طه والملك والقلم والنبأ",
+      "ayahs": 130,
+      "duration": 1029.4,
+      "video_id": "Yp_Sf15CMDI",
+      "date": "2026-12-02 12:22:09"
     }
   ],
-  "daily_cycle_idx": 46,
+  "daily_cycle_idx": 47,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -451,8 +459,9 @@
     "330898_medium.mp4",
     "382120_medium.mp4",
     "42420-431511648_medium.mp4",
-    "91064-625091880_medium.mp4"
+    "91064-625091880_medium.mp4",
+    "99973-658725823_medium.mp4"
   ],
-  "compilation_idx": 20,
+  "compilation_idx": 21,
   "ruqyah_idx": 21
 }
