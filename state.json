@@ -1,5 +1,5 @@
 {
-  "total_generated": 49,
+  "total_generated": 50,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -431,9 +431,17 @@
       "duration": 980.5,
       "video_id": "zb-FDh8tvfc",
       "date": "2026-12-04 21:53:27"
+    },
+    {
+      "kind": "compilation",
+      "title": "جزء تبارك المختصر | الملك والقلم والحاقة والمعارج ونوح",
+      "ayahs": 148,
+      "duration": 1252.3,
+      "video_id": "1VZhh9xUl6g",
+      "date": "2026-12-05 21:50:54"
     }
   ],
-  "daily_cycle_idx": 49,
+  "daily_cycle_idx": 50,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -480,8 +488,9 @@
     "91064-625091880_medium.mp4",
     "99973-658725823_medium.mp4",
     "Ambient_light_shifting_through_window.mp4",
-    "Calm_canal_and_palms_sunset_reflection.jpg"
+    "Calm_canal_and_palms_sunset_reflection.jpg",
+    "Cozy_stone_fireplace_and_glowing_embers.jpg"
   ],
-  "compilation_idx": 21,
+  "compilation_idx": 22,
   "ruqyah_idx": 22
 }
