@@ -1,11 +1,11 @@
 {
-  "total_generated": 50,
+  "total_generated": 51,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 42,
   "last_long_reciter_idx": 0,
-  "batch_idx": 22,
+  "batch_idx": 23,
   "history": [
     {
       "kind": "long_surah",
@@ -439,9 +439,18 @@
       "duration": 1252.3,
       "video_id": "1VZhh9xUl6g",
       "date": "2026-12-05 21:50:54"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "sleep",
+      "title": "رقية النوم والسكينة",
+      "ayahs": 39,
+      "duration": 331.6,
+      "video_id": "8Vbeklinfbs",
+      "date": "2026-12-06 21:39:43"
     }
   ],
-  "daily_cycle_idx": 50,
+  "daily_cycle_idx": 51,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -489,8 +498,9 @@
     "99973-658725823_medium.mp4",
     "Ambient_light_shifting_through_window.mp4",
     "Calm_canal_and_palms_sunset_reflection.jpg",
-    "Cozy_stone_fireplace_and_glowing_embers.jpg"
+    "Cozy_stone_fireplace_and_glowing_embers.jpg",
+    "Embers_glowing_in_fire_pit_20260912161849.jpeg"
   ],
   "compilation_idx": 22,
-  "ruqyah_idx": 22
+  "ruqyah_idx": 23
 }
