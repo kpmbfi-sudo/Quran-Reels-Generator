@@ -1,9 +1,9 @@
 {
-  "total_generated": 51,
+  "total_generated": 52,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
-  "last_long_surah": 42,
+  "last_long_surah": 44,
   "last_long_reciter_idx": 0,
   "batch_idx": 23,
   "history": [
@@ -448,9 +448,18 @@
       "duration": 331.6,
       "video_id": "8Vbeklinfbs",
       "date": "2026-12-06 21:39:43"
+    },
+    {
+      "kind": "long_surah",
+      "surah": 44,
+      "surah_name": "سورة الدخان",
+      "ayahs": 59,
+      "duration": 479.3,
+      "video_id": "BKAU0Oq9vvI",
+      "date": "2026-12-08 03:21:30"
     }
   ],
-  "daily_cycle_idx": 51,
+  "daily_cycle_idx": 52,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -499,7 +508,8 @@
     "Ambient_light_shifting_through_window.mp4",
     "Calm_canal_and_palms_sunset_reflection.jpg",
     "Cozy_stone_fireplace_and_glowing_embers.jpg",
-    "Embers_glowing_in_fire_pit_20260912161849.jpeg"
+    "Embers_glowing_in_fire_pit_20260912161849.jpeg",
+    "Embers_glowing_with_rising_smoke_20260912161804.mp4"
   ],
   "compilation_idx": 22,
   "ruqyah_idx": 23
