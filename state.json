@@ -1,5 +1,5 @@
 {
-  "total_generated": 52,
+  "total_generated": 53,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -457,9 +457,17 @@
       "duration": 479.3,
       "video_id": "BKAU0Oq9vvI",
       "date": "2026-12-08 03:21:30"
+    },
+    {
+      "kind": "compilation",
+      "title": "سور الجنة والنار | الواقعة والطارق والغاشية والزلزلة والقارعة",
+      "ayahs": 88,
+      "duration": 367.2,
+      "video_id": "bg4-qkqzoJ4",
+      "date": "2026-12-09 00:34:08"
     }
   ],
-  "daily_cycle_idx": 52,
+  "daily_cycle_idx": 53,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -509,8 +517,9 @@
     "Calm_canal_and_palms_sunset_reflection.jpg",
     "Cozy_stone_fireplace_and_glowing_embers.jpg",
     "Embers_glowing_in_fire_pit_20260912161849.jpeg",
-    "Embers_glowing_with_rising_smoke_20260912161804.mp4"
+    "Embers_glowing_with_rising_smoke_20260912161804.mp4",
+    "Gentle_ripples_on_water_canal_20260912161841.mp4"
   ],
-  "compilation_idx": 22,
+  "compilation_idx": 23,
   "ruqyah_idx": 23
 }
