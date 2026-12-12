@@ -1,5 +1,5 @@
 {
-  "total_generated": 55,
+  "total_generated": 56,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -483,9 +483,17 @@
       "duration": 606.8,
       "video_id": "I8wkLiZa0qE",
       "date": "2026-12-11 06:58:52"
+    },
+    {
+      "kind": "compilation",
+      "title": "القرآن كلام الله | الرحمن والنبأ والفجر والشمس والضحى",
+      "ayahs": 127,
+      "duration": 657.5,
+      "video_id": "xvGRHw2dLmY",
+      "date": "2026-12-12 06:59:44"
     }
   ],
-  "daily_cycle_idx": 55,
+  "daily_cycle_idx": 56,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -538,8 +546,9 @@
     "Embers_glowing_with_rising_smoke_20260912161804.mp4",
     "Gentle_ripples_on_water_canal_20260912161841.mp4",
     "Kerosene_lamp_and_twinkling_stars_20260912161810.mp4",
-    "Kerosene_lamp_burning_20260912155311.mp4"
+    "Kerosene_lamp_burning_20260912155311.mp4",
+    "Kerosene_lamp_by_rustic_window_20260912170757.jpeg"
   ],
-  "compilation_idx": 23,
+  "compilation_idx": 24,
   "ruqyah_idx": 24
 }
