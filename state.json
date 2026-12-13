@@ -1,11 +1,11 @@
 {
-  "total_generated": 56,
+  "total_generated": 57,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 45,
   "last_long_reciter_idx": 0,
-  "batch_idx": 24,
+  "batch_idx": 25,
   "history": [
     {
       "kind": "long_surah",
@@ -491,9 +491,18 @@
       "duration": 657.5,
       "video_id": "xvGRHw2dLmY",
       "date": "2026-12-12 06:59:44"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "complete",
+      "title": "الرقية الشرعية الشاملة",
+      "ayahs": 61,
+      "duration": 581.8,
+      "video_id": "D84tEWzaOzc",
+      "date": "2026-12-13 05:32:33"
     }
   ],
-  "daily_cycle_idx": 56,
+  "daily_cycle_idx": 57,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -547,8 +556,9 @@
     "Gentle_ripples_on_water_canal_20260912161841.mp4",
     "Kerosene_lamp_and_twinkling_stars_20260912161810.mp4",
     "Kerosene_lamp_burning_20260912155311.mp4",
-    "Kerosene_lamp_by_rustic_window_20260912170757.jpeg"
+    "Kerosene_lamp_by_rustic_window_20260912170757.jpeg",
+    "Kerosene_lamp_with_flickering_fire_20260912160346.mp4"
   ],
   "compilation_idx": 24,
-  "ruqyah_idx": 24
+  "ruqyah_idx": 25
 }
