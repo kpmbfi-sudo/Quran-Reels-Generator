@@ -1,9 +1,9 @@
 {
-  "total_generated": 57,
+  "total_generated": 58,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
-  "last_long_surah": 45,
+  "last_long_surah": 46,
   "last_long_reciter_idx": 0,
   "batch_idx": 25,
   "history": [
@@ -500,9 +500,18 @@
       "duration": 581.8,
       "video_id": "D84tEWzaOzc",
       "date": "2026-12-13 05:32:33"
+    },
+    {
+      "kind": "long_surah",
+      "surah": 46,
+      "surah_name": "سورة الأحقاف",
+      "ayahs": 35,
+      "duration": 823.3,
+      "video_id": "pVj9jBsbTAI",
+      "date": "2026-12-14 04:55:25"
     }
   ],
-  "daily_cycle_idx": 57,
+  "daily_cycle_idx": 58,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -557,7 +566,8 @@
     "Kerosene_lamp_and_twinkling_stars_20260912161810.mp4",
     "Kerosene_lamp_burning_20260912155311.mp4",
     "Kerosene_lamp_by_rustic_window_20260912170757.jpeg",
-    "Kerosene_lamp_with_flickering_fire_20260912160346.mp4"
+    "Kerosene_lamp_with_flickering_fire_20260912160346.mp4",
+    "Moon_visible_through_rustic_window_20260912170805.jpeg"
   ],
   "compilation_idx": 24,
   "ruqyah_idx": 25
