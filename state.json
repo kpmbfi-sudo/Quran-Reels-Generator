@@ -1,5 +1,5 @@
 {
-  "total_generated": 58,
+  "total_generated": 59,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -509,9 +509,17 @@
       "duration": 823.3,
       "video_id": "pVj9jBsbTAI",
       "date": "2026-12-14 04:55:25"
+    },
+    {
+      "kind": "compilation",
+      "title": "خواتيم القرآن الكريم | جزء عمَّ المختصر",
+      "ayahs": 119,
+      "duration": 525.0,
+      "video_id": "vqz1XTMQwAg",
+      "date": "2026-12-15 11:12:02"
     }
   ],
-  "daily_cycle_idx": 58,
+  "daily_cycle_idx": 59,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -567,8 +575,9 @@
     "Kerosene_lamp_burning_20260912155311.mp4",
     "Kerosene_lamp_by_rustic_window_20260912170757.jpeg",
     "Kerosene_lamp_with_flickering_fire_20260912160346.mp4",
-    "Moon_visible_through_rustic_window_20260912170805.jpeg"
+    "Moon_visible_through_rustic_window_20260912170805.jpeg",
+    "Rain_falling_on_rustic_window_with_lantern.jpg"
   ],
-  "compilation_idx": 24,
+  "compilation_idx": 25,
   "ruqyah_idx": 25
 }
