@@ -1,9 +1,9 @@
 {
-  "total_generated": 60,
+  "total_generated": 61,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
-  "last_long_surah": 46,
+  "last_long_surah": 47,
   "last_long_reciter_idx": 0,
   "batch_idx": 26,
   "history": [
@@ -526,9 +526,18 @@
       "duration": 256.1,
       "video_id": "NCgytToxEW8",
       "date": "2026-12-16 06:56:45"
+    },
+    {
+      "kind": "long_surah",
+      "surah": 47,
+      "surah_name": "سورة محمد",
+      "ayahs": 38,
+      "duration": 726.0,
+      "video_id": "9wAgrLOB4Oo",
+      "date": "2026-12-16 22:06:01"
     }
   ],
-  "daily_cycle_idx": 60,
+  "daily_cycle_idx": 61,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -586,7 +595,8 @@
     "Kerosene_lamp_with_flickering_fire_20260912160346.mp4",
     "Moon_visible_through_rustic_window_20260912170805.jpeg",
     "Rain_falling_on_rustic_window_with_lantern.jpg",
-    "Rippling_water_canal_and_palms_20260912161832.mp4"
+    "Rippling_water_canal_and_palms_20260912161832.mp4",
+    "coverr-rain-falling-in-the-forest-9275-1080p.mp4"
   ],
   "compilation_idx": 25,
   "ruqyah_idx": 26
