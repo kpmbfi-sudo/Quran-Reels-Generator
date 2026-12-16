@@ -1,11 +1,11 @@
 {
-  "total_generated": 59,
+  "total_generated": 60,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 46,
   "last_long_reciter_idx": 0,
-  "batch_idx": 25,
+  "batch_idx": 26,
   "history": [
     {
       "kind": "long_surah",
@@ -517,9 +517,18 @@
       "duration": 525.0,
       "video_id": "vqz1XTMQwAg",
       "date": "2026-12-15 11:12:02"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "hasad",
+      "title": "رقية الحسد والعين",
+      "ayahs": 28,
+      "duration": 256.1,
+      "video_id": "NCgytToxEW8",
+      "date": "2026-12-16 06:56:45"
     }
   ],
-  "daily_cycle_idx": 59,
+  "daily_cycle_idx": 60,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -576,8 +585,9 @@
     "Kerosene_lamp_by_rustic_window_20260912170757.jpeg",
     "Kerosene_lamp_with_flickering_fire_20260912160346.mp4",
     "Moon_visible_through_rustic_window_20260912170805.jpeg",
-    "Rain_falling_on_rustic_window_with_lantern.jpg"
+    "Rain_falling_on_rustic_window_with_lantern.jpg",
+    "Rippling_water_canal_and_palms_20260912161832.mp4"
   ],
   "compilation_idx": 25,
-  "ruqyah_idx": 25
+  "ruqyah_idx": 26
 }
