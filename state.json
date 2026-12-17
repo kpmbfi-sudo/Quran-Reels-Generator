@@ -1,5 +1,5 @@
 {
-  "total_generated": 61,
+  "total_generated": 62,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -535,9 +535,17 @@
       "duration": 726.0,
       "video_id": "9wAgrLOB4Oo",
       "date": "2026-12-16 22:06:01"
+    },
+    {
+      "kind": "compilation",
+      "title": "السور الخمس العظيمة | يس والرحمن والواقعة والملك والنبأ",
+      "ayahs": 210,
+      "duration": 1674.5,
+      "video_id": "d4okp7yvV4A",
+      "date": "2026-12-17 19:00:30"
     }
   ],
-  "daily_cycle_idx": 61,
+  "daily_cycle_idx": 62,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -596,8 +604,9 @@
     "Moon_visible_through_rustic_window_20260912170805.jpeg",
     "Rain_falling_on_rustic_window_with_lantern.jpg",
     "Rippling_water_canal_and_palms_20260912161832.mp4",
-    "coverr-rain-falling-in-the-forest-9275-1080p.mp4"
+    "coverr-rain-falling-in-the-forest-9275-1080p.mp4",
+    "coverr-sunrise-in-costa-rica-1299-1080p.mp4"
   ],
-  "compilation_idx": 25,
+  "compilation_idx": 26,
   "ruqyah_idx": 26
 }
