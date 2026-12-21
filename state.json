@@ -1,11 +1,11 @@
 {
-  "total_generated": 65,
+  "total_generated": 66,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 48,
   "last_long_reciter_idx": 0,
-  "batch_idx": 27,
+  "batch_idx": 28,
   "history": [
     {
       "kind": "long_surah",
@@ -569,12 +569,22 @@
       "duration": 307.9,
       "video_id": "e0eKxiMOj0w",
       "date": "2026-12-20 18:09:38"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "jinn",
+      "title": "رقية المس والجن والتحصين",
+      "ayahs": 54,
+      "duration": 522.0,
+      "video_id": "zzXc_4H9TUA",
+      "date": "2026-12-21 21:59:52"
     }
   ],
-  "daily_cycle_idx": 65,
+  "daily_cycle_idx": 66,
   "used_backgrounds": [
-    "106980-674703577_medium.mp4"
+    "106980-674703577_medium.mp4",
+    "108292-680195115.mp4"
   ],
   "compilation_idx": 27,
-  "ruqyah_idx": 27
+  "ruqyah_idx": 28
 }
