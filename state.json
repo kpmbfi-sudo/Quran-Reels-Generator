@@ -1,9 +1,9 @@
 {
-  "total_generated": 66,
+  "total_generated": 67,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
-  "last_long_surah": 48,
+  "last_long_surah": 49,
   "last_long_reciter_idx": 0,
   "batch_idx": 28,
   "history": [
@@ -578,12 +578,22 @@
       "duration": 522.0,
       "video_id": "zzXc_4H9TUA",
       "date": "2026-12-21 21:59:52"
+    },
+    {
+      "kind": "long_surah",
+      "surah": 49,
+      "surah_name": "سورة الحجرات",
+      "ayahs": 18,
+      "duration": 486.6,
+      "video_id": "440s9pDLuVQ",
+      "date": "2026-12-22 20:10:37"
     }
   ],
-  "daily_cycle_idx": 66,
+  "daily_cycle_idx": 67,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
-    "108292-680195115.mp4"
+    "108292-680195115.mp4",
+    "11186-228573647_medium.mp4"
   ],
   "compilation_idx": 27,
   "ruqyah_idx": 28
