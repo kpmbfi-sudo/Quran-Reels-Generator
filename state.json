@@ -1,5 +1,5 @@
 {
-  "total_generated": 67,
+  "total_generated": 68,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -587,14 +587,23 @@
       "duration": 486.6,
       "video_id": "440s9pDLuVQ",
       "date": "2026-12-22 20:10:37"
+    },
+    {
+      "kind": "compilation",
+      "title": "المعوذات والفاتحة | تحصين وإيمان",
+      "ayahs": 28,
+      "duration": 122.7,
+      "video_id": "w21z_gui0xc",
+      "date": "2026-12-23 20:02:45"
     }
   ],
-  "daily_cycle_idx": 67,
+  "daily_cycle_idx": 68,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
-    "11186-228573647_medium.mp4"
+    "11186-228573647_medium.mp4",
+    "117192-710602960_medium.mp4"
   ],
-  "compilation_idx": 27,
+  "compilation_idx": 28,
   "ruqyah_idx": 28
 }
