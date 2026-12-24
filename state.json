@@ -1,11 +1,11 @@
 {
-  "total_generated": 68,
+  "total_generated": 69,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 49,
   "last_long_reciter_idx": 0,
-  "batch_idx": 28,
+  "batch_idx": 29,
   "history": [
     {
       "kind": "long_surah",
@@ -595,15 +595,25 @@
       "duration": 122.7,
       "video_id": "w21z_gui0xc",
       "date": "2026-12-23 20:02:45"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "sleep",
+      "title": "رقية النوم والسكينة",
+      "ayahs": 39,
+      "duration": 331.6,
+      "video_id": "Cyud676A0io",
+      "date": "2026-12-24 19:47:38"
     }
   ],
-  "daily_cycle_idx": 68,
+  "daily_cycle_idx": 69,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
     "11186-228573647_medium.mp4",
-    "117192-710602960_medium.mp4"
+    "117192-710602960_medium.mp4",
+    "11722-231759069_medium.mp4"
   ],
   "compilation_idx": 28,
-  "ruqyah_idx": 28
+  "ruqyah_idx": 29
 }
