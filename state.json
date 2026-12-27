@@ -1,11 +1,11 @@
 {
-  "total_generated": 71,
+  "total_generated": 72,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
   "last_long_surah": 50,
   "last_long_reciter_idx": 0,
-  "batch_idx": 29,
+  "batch_idx": 30,
   "history": [
     {
       "kind": "long_surah",
@@ -621,9 +621,18 @@
       "duration": 1029.4,
       "video_id": "vWK4FyfwoWU",
       "date": "2026-12-26 18:42:37"
+    },
+    {
+      "kind": "ruqyah",
+      "ruqyah": "rizq",
+      "title": "رقية الرزق وتيسير الحال",
+      "ayahs": 51,
+      "duration": 465.3,
+      "video_id": "686Ts5WAiIM",
+      "date": "2026-12-27 18:47:34"
     }
   ],
-  "daily_cycle_idx": 71,
+  "daily_cycle_idx": 72,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -631,8 +640,9 @@
     "117192-710602960_medium.mp4",
     "11722-231759069_medium.mp4",
     "120005-719443947_medium.mp4",
-    "123091-726838254_medium.mp4"
+    "123091-726838254_medium.mp4",
+    "123855-729425455_medium.mp4"
   ],
   "compilation_idx": 29,
-  "ruqyah_idx": 29
+  "ruqyah_idx": 30
 }
