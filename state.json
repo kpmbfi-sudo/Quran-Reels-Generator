@@ -1,5 +1,5 @@
 {
-  "total_generated": 76,
+  "total_generated": 77,
   "last_reciter_idx": 0,
   "last_surah": 1,
   "last_ayah": 0,
@@ -665,9 +665,17 @@
       "duration": 343.5,
       "video_id": "CbTOq47D29A",
       "date": "2026-12-31 20:50:56"
+    },
+    {
+      "kind": "compilation",
+      "title": "سور الجنة والنار | الواقعة والطارق والغاشية والزلزلة والقارعة",
+      "ayahs": 88,
+      "duration": 367.2,
+      "video_id": "I0bPqf0UTxo",
+      "date": "2027-01-01 21:14:08"
     }
   ],
-  "daily_cycle_idx": 76,
+  "daily_cycle_idx": 77,
   "used_backgrounds": [
     "106980-674703577_medium.mp4",
     "108292-680195115.mp4",
@@ -680,8 +688,9 @@
     "126997-737419656_medium.mp4",
     "127850-739487680_medium.mp4",
     "149897-797491512_medium.mp4",
-    "150144-797999285_medium.mp4"
+    "150144-797999285_medium.mp4",
+    "150394-798440973_medium.mp4"
   ],
-  "compilation_idx": 30,
+  "compilation_idx": 31,
   "ruqyah_idx": 31
 }
